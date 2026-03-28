@@ -1,3 +1,10 @@
 # Task Git
-Basic calculator using Python
-Includes: add, subtract, multiply, divide
+
+## Description
+Basic calculator using Python.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
